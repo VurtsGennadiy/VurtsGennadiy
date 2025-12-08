@@ -1,16 +1,75 @@
+<!-- Greetings -->
 ## Hi there 👋
 
-<!--
-**VurtsGennadiy/VurtsGennadiy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Backend Developer** 👨‍💻 specializing in **Java** and **Spring Boot**, currently based in Omsk, Russia.
 
-Here are some ideas to get you started:
+🎓 Background in electrical engineering — now fully focused on software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 I am currently open to job offers in Java development. 
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:vgd2001+github@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/VurtsGD)
+
+---
+
+## 🛠️ Tech Stack
+
+- Java, Spring Boot, Spring Data, Spring Cloud, PostgreSQL, JUnit, Docker, Kafka, C#, Arduino
+
+---
+
+
+## 🚀 Projects
+
+- [**Explore With Me**](https://github.com/VurtsGennadiy/java-plus-graduation) —   A microservice-based event discovery platform: 
+users can find events (exhibitions, hikes, movie nights), join them, or create their own and gather participants. 
+Includes a recommendation engine that suggests events based on user activity and event similarity.
+ 
+  Backend: Java, Spring Boot, Spring Data, Spring Cloud, PostgreSQL, Kafka
+
+
+- [**Smart Home Tech**](https://github.com/VurtsGennadiy/plus-smart-home-tech) — IoT e-commerce & automation platform
+  Online store for smart home devices + backend for collecting sensor data and triggering automation scenarios (e.g.,
+  “turn on lights if motion detected after sunset”).
+
+  Backend: Java, Spring Boot, Spring Data, Spring Cloud, Kafka, PostgreSQL
+
+
+- [**Bank REST**](https://github.com/VurtsGennadiy/bank_rest) — Banking card management system (test assignment)
+  CRUD for cards, balance tracking, and money transfers between accounts with transaction safety.
+
+  Backend: Java, Spring Boot, Spring Data, PostgreSQL, JUnit, Mockito
+
+
+- [**ShareIt**](https://github.com/VurtsGennadiy/java-shareit) - Peer-to-peer item sharing platform
+  Users lend and borrow physical items (e.g., tools, books) with availability tracking and booking logic.
+
+  Backend: Java, Spring Boot, Spring Data, PostgreSQL, JUnit
+
+
+- [**Filmorate**](https://github.com/VurtsGennadiy/java-filmorate) - Social movie recommendation platform: users rate films, leave reviews, follow friends, and receive personalized recommendations.
+  
+  Backend: Java, Spring Boot, SQL, H2
+
+
+- [**Kanban**](https://github.com/VurtsGennadiy/java-kanban) - Task management system supporting tasks, subtasks, and epics (composite tasks).
+Features include status tracking (NEW/IN_PROGRESS/DONE), time planning (start time & duration), conflict detection.
+
+  Backend: Java, JUnit
+
+
+- [**Snake Game**](https://github.com/VurtsGennadiy/SnakeGame-on-Blazor) - Browser-based Classic arcade game *Snake* implemented with C# and Blazor.
+
+  Tech: C#, Blazor
+
+
+- [**Table Clock**](https://github.com/VurtsGennadiy/TableClock) - TableClock — Arduino-based alarm clock
+  Physical alarm clock with 4 digits 7 segments display, real-time clock, temperature sensor, buzzer alarm.
+---
+
+[![](https://github-readme-stats.vercel.app/api/top-langs/?username=VurtsGennadiy&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+
+![](https://komarev.com/ghpvc/?username=VurtsGennadiy)
+
+
+
