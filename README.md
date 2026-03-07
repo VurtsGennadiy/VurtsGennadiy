@@ -17,11 +17,24 @@ I'm a **Backend Developer** 👨‍💻 specializing in **Java** and **Spring Bo
 - Java, Spring Boot, Spring Data, Spring Cloud, PostgreSQL, JUnit, Docker, Kafka, C#, Arduino
 
 ---
+## Test tasks
 
+- [**Document Service**](https://github.com/VurtsGennadiy/document-service) - backend application for managing document workflows. It supports document creation, status transitions (DRAFT → SUBMITTED → APPROVED), automatic document number generation, and maintains a complete history of status changes. The service provides a REST API with Swagger documentation, batch operations for bulk status updates, and background workers for asynchronous processing.
+
+  Tech: Java 21, Spring Boot, Spring Data JPA, Spring Web, PostgreSQL, Liquibase, Docker, JUnit, Testcontainers, Maven
+
+- [Bank REST](https://github.com/VurtsGennadiy/bank_rest) - Bank Rest API is a backend application for managing banking cards and processing transfers, built with Java and Spring Boot. It provides role-based access control (ADMIN/USER) with JWT authentication, allowing administrators to manage users and cards while enabling customers to view balances, transfer funds, and request card blocking. The service features a REST API with Swagger documentation, input validation, global error handling, and secure password storage using bcrypt.
+
+  Tech: Java 21, Spring Boot, Spring Data JPA, Spring Web, Spring Security, JWT, PostgreSQL, Docker, Liquibase, JUnit, Maven
+
+- [file-content-filtering-utility](https://github.com/VurtsGennadiy/file-content-filtering-utility) - command-line Java 21 application that processes text files containing mixed data types and separates integers, floating-point numbers, and strings into distinct output files. It supports flexible configuration via CLI arguments, including custom output paths, filename prefixes, append mode, and two levels of statistics reporting (brief counts or detailed metrics like min/max values and string lengths).
+
+  Tech: Java 21, JUnit, Maven
+---
 
 ## 🚀 Projects
 
-- [**Explore With Me**](https://github.com/VurtsGennadiy/java-plus-graduation) —   A microservice-based event discovery platform: 
+- [**Explore With Me**](https://github.com/VurtsGennadiy/java-plus-graduation) — A microservice-based event discovery platform: 
 users can find events (exhibitions, hikes, movie nights), join them, or create their own and gather participants. 
 Includes a recommendation engine that suggests events based on user activity and event similarity.
  
